@@ -1,3 +1,4 @@
+
 class Solution {
     public int maxProfit(int[] prices) {
         int maxProfit = 0;
@@ -9,3 +10,5 @@ class Solution {
         return maxProfit;
     }
 }
+
+// Greedy automatically avoids overlapping transactions and unnecessary losses by collecting only positive adjacent differences.
