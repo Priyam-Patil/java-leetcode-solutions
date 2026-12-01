@@ -1,7 +1,8 @@
-// sliding window
+// sliding window(same as leetcode 567)
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
         List<Integer> ans = new ArrayList<Integer>();
+
         int[] pcnt = new int[26];
         for (char ch : p.toCharArray()) {
             pcnt[ch - 'a']++;
